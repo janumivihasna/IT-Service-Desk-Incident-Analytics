@@ -87,23 +87,17 @@ Please refer to the original dataset page for source details, licensing, and usa
 
 ## Dashboard Preview
 
-### 1. Home Page
-![Home Dashboard](Screenshots/Home.png)
+### Home Page
 
-### 2. Executive Overview
-![Executive Overview](Screenshots/Executive_Overview.png)
+![Home Dashboard](./Screenshots/Home.png)
 
-### 3. SLA Performance
-![SLA Performance](Screenshots/SLA_Performance.png)
+### Executive Overview
 
-### 4. Incident Analysis
-![Incident Analysis](Screenshots/Incident_Analysis.png)
+![Executive Overview](./Screenshots/Executive_Overview.png)
 
-### 5. Team Performance
-![Team Performance](Screenshots/Team_Performance.png)
+### SLA Performance
 
-The Power BI dashboard is available in the `PowerBI` folder.
-
+![SLA Performance](./Screenshots/SLA_Performance.png)
 ## Author
 
 Developed as a Data Analytics portfolio project using Microsoft Power BI.
