@@ -84,20 +84,21 @@ Source: Kaggle – IT Incident Log Dataset.
 Please refer to the original dataset page for source details, licensing, and usage conditions.
 
 ## Project File
+[Download Power BI Dashboard](ITSM_Incident_Management_Analytics.pbix)
 
 ## Dashboard Preview
 
-### Home Page
+### 1. Home Page
+![Home Page](Home.jpg)
 
-![Home Dashboard](./Screenshots/Home.png)
+### 2. Executive Overview
+![Executive Overview](Executive%20Overview.jpg)
 
-### Executive Overview
+### 3. SLA Performance
+![SLA Performance](SLA%20Performance.jpg)
 
-![Executive Overview](./Screenshots/Executive_Overview.png)
+### 4. Incident Analysis
+![Incident Analysis](Incident%20Analysis.jpg)
 
-### SLA Performance
-
-![SLA Performance](./Screenshots/SLA_Performance.png)
-## Author
-
-Developed as a Data Analytics portfolio project using Microsoft Power BI.
+### 5. Team Performance
+![Team Performance](Team%20Performance.jpg)
